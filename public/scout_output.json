@@ -1,0 +1,56 @@
+[
+  {
+    "id": 14,
+    "title": "PPP pricing",
+    "subreddit": "r/SaaS",
+    "url": "https://reddit.com/r/SaaS/comments/example14",
+    "score": 42,
+    "timestamp": "2026-02-18T14:32:00Z",
+    "status": "new"
+  },
+  {
+    "id": 18,
+    "title": "Portfolio tracker",
+    "subreddit": "r/SideProject",
+    "url": "https://reddit.com/r/SideProject/comments/example18",
+    "score": 87,
+    "timestamp": "2026-02-18T14:28:00Z",
+    "status": "new"
+  },
+  {
+    "id": 22,
+    "title": "Open source CRM for freelancers",
+    "subreddit": "r/smallbusiness",
+    "url": "https://reddit.com/r/smallbusiness/comments/example22",
+    "score": 63,
+    "timestamp": "2026-02-18T14:15:00Z",
+    "status": "reviewed"
+  },
+  {
+    "id": 25,
+    "title": "AI meeting note taker recommendations",
+    "subreddit": "r/Entrepreneur",
+    "url": "https://reddit.com/r/Entrepreneur/comments/example25",
+    "score": 31,
+    "timestamp": "2026-02-18T14:02:00Z",
+    "status": "new"
+  },
+  {
+    "id": 29,
+    "title": "Cheapest way to accept payments in EU",
+    "subreddit": "r/SaaS",
+    "url": "https://reddit.com/r/SaaS/comments/example29",
+    "score": 55,
+    "timestamp": "2026-02-18T13:47:00Z",
+    "status": "new"
+  },
+  {
+    "id": 33,
+    "title": "Landing page builder with analytics built in",
+    "subreddit": "r/SideProject",
+    "url": "https://reddit.com/r/SideProject/comments/example33",
+    "score": 19,
+    "timestamp": "2026-02-18T13:30:00Z",
+    "status": "reviewed"
+  }
+]
