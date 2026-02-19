@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { CopyToClipboard } from "react-copy-to-clipboard";
 import { GlassPanel } from "@/components/dashboard/GlassPanel";
 import { Copy, Check } from "lucide-react";
 
@@ -67,10 +68,11 @@ export async function middleware(req: NextRequest) {
     },
   };
 
-  const handleCopy = async (tab: Tab) => {
-    await navigator.clipboard.writeText(snippets[tab].code);
-    setCopied(tab);
-    setTimeout(() => setCopied(null), 2000);
+  const handleCopy = (_text: string, result: boolean) => {
+    if (result) {
+      setCopied(activeTab);
+      setTimeout(() => setCopied(null), 2000);
+    }
   };
 
   const active = snippets[activeTab];
@@ -106,22 +108,23 @@ export async function middleware(req: NextRequest) {
             {active.filename}
           </span>
         </div>
-        <button
-          onClick={() => handleCopy(activeTab)}
-          className="flex items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground transition-colors"
-        >
-          {copied === activeTab ? (
-            <>
-              <Check className="w-3.5 h-3.5 text-emerald-400" />
-              <span className="text-emerald-400">Copied</span>
-            </>
-          ) : (
-            <>
-              <Copy className="w-3.5 h-3.5" />
-              <span>Copy</span>
-            </>
-          )}
-        </button>
+        <CopyToClipboard text={active.code} onCopy={handleCopy}>
+          <button
+            className="flex items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground transition-colors"
+          >
+            {copied === activeTab ? (
+              <>
+                <Check className="w-3.5 h-3.5 text-emerald-400" />
+                <span className="text-emerald-400">Copied</span>
+              </>
+            ) : (
+              <>
+                <Copy className="w-3.5 h-3.5" />
+                <span>Copy</span>
+              </>
+            )}
+          </button>
+        </CopyToClipboard>
       </div>
 
       {/* Code */}
