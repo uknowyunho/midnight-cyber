@@ -13,8 +13,8 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Midnight Cyber Dashboard",
-  description: "Real-time cyber operations dashboard with neon glassmorphism design",
+  title: "GlobalPrice.ai — Stop Losing 25% of Your Global Revenue",
+  description: "Localize your SaaS pricing with one line of code. PPP-adjusted prices for 195+ countries.",
 };
 
 export default function RootLayout({
